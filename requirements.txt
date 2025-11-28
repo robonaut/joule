@@ -1,0 +1,3 @@
+# Optional dependencies for opdracht 5 hashing demo
+argon2-cffi
+bcrypt
